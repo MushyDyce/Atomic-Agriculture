@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3 uid="uid://uuwwa0oybx50"]
+
+[ext_resource type="Script" path="res://scripts/dial.gd" id="1_f0o4t"]
+[ext_resource type="Texture2D" uid="uid://bj2owdtr2qhgu" path="res://sprites/dial.png" id="2_wa4xy"]
+[ext_resource type="Texture2D" uid="uid://dtihlgx0h0g20" path="res://sprites/timer.png" id="4_jdj3h"]
+[ext_resource type="AudioStream" uid="uid://c78n0euo4p8jx" path="res://sfx/dial_ticks.mp3" id="4_vllnf"]
+
+[node name="Dial" type="Node2D"]
+script = ExtResource("1_f0o4t")
+
+[node name="Timer" type="Sprite2D" parent="."]
+texture = ExtResource("4_jdj3h")
+
+[node name="Dial" type="Sprite2D" parent="."]
+position = Vector2(37, 7)
+scale = Vector2(1.8662, 1.8662)
+texture = ExtResource("2_wa4xy")
+
+[node name="tick" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4_vllnf")
+volume_db = 10.0
+max_distance = 1000.0
+attenuation = 1.1487e-05
+panning_strength = 0.0

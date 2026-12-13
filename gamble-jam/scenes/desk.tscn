@@ -1,0 +1,1215 @@
+[gd_scene load_steps=88 format=3 uid="uid://dpdibckr4lok0"]
+
+[ext_resource type="Script" path="res://scripts/desk.gd" id="1_q1cto"]
+[ext_resource type="Texture2D" uid="uid://cyxga4omwyjcm" path="res://sprites/tutorial back.png" id="2_q6yjk"]
+[ext_resource type="PackedScene" uid="uid://uuwwa0oybx50" path="res://scenes/dial.tscn" id="2_xh76d"]
+[ext_resource type="Texture2D" uid="uid://cojijtmwt0k7w" path="res://sprites/clay pot.png" id="3_ac7d1"]
+[ext_resource type="Texture2D" uid="uid://msbqv75q10ky" path="res://sprites/growing.png" id="4_s8hfo"]
+[ext_resource type="Texture2D" uid="uid://b1bo3agy0mpfp" path="res://sprites/tomato/tomato_cherry.png" id="5_elg6r"]
+[ext_resource type="Texture2D" uid="uid://ddieils6vx40c" path="res://sprites/tomato/tomato_base.png" id="5_gqoce"]
+[ext_resource type="Texture2D" uid="uid://br3aotdgbul6h" path="res://sprites/tomato/tomato_black.png" id="6_obqx6"]
+[ext_resource type="Texture2D" uid="uid://c34rsska0pbw4" path="res://sprites/tomato/tomato_purple.png" id="7_fmrjj"]
+[ext_resource type="Texture2D" uid="uid://d2ih2eo63vlpb" path="res://sprites/enter.png" id="8_0awdp"]
+[ext_resource type="Texture2D" uid="uid://bxpmwo8gu46xe" path="res://sprites/tomato/tomato_apple.png" id="8_lugi2"]
+[ext_resource type="Texture2D" uid="uid://p13ie28j61i7" path="res://sprites/notebook/notebook.png" id="8_nu4ko"]
+[ext_resource type="Texture2D" uid="uid://bkwlbdtgocufv" path="res://sprites/notebook/3 Win.png" id="9_rfg2f"]
+[ext_resource type="Texture2D" uid="uid://bfdov67accafa" path="res://sprites/notebook/4 Fail.png" id="10_donw6"]
+[ext_resource type="Texture2D" uid="uid://dkpf1glltky2m" path="res://sprites/desk.png" id="10_g7pce"]
+[ext_resource type="Texture2D" uid="uid://cueoaokuuchqs" path="res://sprites/buy_tomato.png" id="11_26t7q"]
+[ext_resource type="Texture2D" uid="uid://dcpxbokspkspd" path="res://sprites/notebook/diff ok.png" id="12_pyakf"]
+[ext_resource type="Texture2D" uid="uid://cab2xob1x627i" path="res://sprites/notebook/diff bad.png" id="12_xxghp"]
+[ext_resource type="Texture2D" uid="uid://o7i8rlkpp7mb" path="res://sprites/tomato/projectiles/tomato background.png" id="13_e1xhw"]
+[ext_resource type="Texture2D" uid="uid://blpxw23kwsyec" path="res://sprites/tomato/projectiles/apple projectile.png" id="13_f5f2t"]
+[ext_resource type="PackedScene" uid="uid://tmdpcdiokl0y" path="res://scenes/shears.tscn" id="13_w5k64"]
+[ext_resource type="Texture2D" uid="uid://drcifh46gyyy5" path="res://sprites/tomato/projectiles/blank projectile.png" id="14_7pboh"]
+[ext_resource type="AudioStream" uid="uid://cuxqrk5bqxhk5" path="res://sfx/campos_tog.mp3" id="14_qd6ed"]
+[ext_resource type="AudioStream" uid="uid://c0s4n2isus30" path="res://sfx/tut_up.mp3" id="14_rn4ev"]
+[ext_resource type="Texture2D" uid="uid://3wlru6mnmco2" path="res://sprites/tomato/projectiles/black projectile.png" id="14_udpqh"]
+[ext_resource type="Texture2D" uid="uid://cvgjbb8hh02ck" path="res://sprites/tomato/projectiles/cherry projectile.png" id="15_xf7pu"]
+[ext_resource type="Texture2D" uid="uid://vtfcqvk7uh5t" path="res://sprites/tomato/projectiles/tomato projectile.png" id="16_2pxe7"]
+[ext_resource type="Texture2D" uid="uid://cojiwnsiwi3vf" path="res://sprites/seeds.png" id="17_5n4yn"]
+[ext_resource type="Texture2D" uid="uid://txbnjxh3mjj1" path="res://sprites/tomato/projectiles/purple projectile.png" id="17_ae7gl"]
+[ext_resource type="Texture2D" uid="uid://c3kevb2dvc8ob" path="res://sprites/last sold.png" id="18_okuis"]
+[ext_resource type="Texture2D" uid="uid://bcd8v6dcylavj" path="res://sprites/bunkhouse-interior-4r-ranch-6c6ac1-1024.jpg" id="20_vl6aj"]
+[ext_resource type="Texture2D" uid="uid://dfxsksg54eeje" path="res://sprites/2017-12-21_Moneymaker_tomato_plant_(Solanum_lycopersicum),_Albufeira.png" id="21_s0lki"]
+[ext_resource type="FontFile" uid="uid://bs1ln3i8pupp4" path="res://sprites/augiepixel.ttf" id="22_5seep"]
+[ext_resource type="Texture2D" uid="uid://nwjcbr1uspn1" path="res://sprites/c.png" id="26_b8ome"]
+[ext_resource type="Texture2D" uid="uid://cxpxlom2td7ru" path="res://sprites/buyer animations/Couple/couple enter_1.png" id="27_0ybji"]
+[ext_resource type="Texture2D" uid="uid://bsr1llaalrv3q" path="res://sprites/buyer animations/DD/dd enter_1.png" id="27_5fduf"]
+[ext_resource type="Texture2D" uid="uid://cdtfg5vhierl" path="res://sprites/z.png" id="27_telyl"]
+[ext_resource type="Texture2D" uid="uid://bslnk0xjdj513" path="res://sprites/buyer animations/DD/dd enter_2.png" id="28_mjqn5"]
+[ext_resource type="Texture2D" uid="uid://21ad2xm3mt6d" path="res://sprites/buyer animations/Couple/couple enter_2.png" id="28_ndfds"]
+[ext_resource type="Texture2D" uid="uid://c3ihdk1pc5uiu" path="res://sprites/x.png" id="28_sdsab"]
+[ext_resource type="Texture2D" uid="uid://72mscf1d2re4" path="res://sprites/buyer animations/DD/dad_daughter.png" id="29_6unlp"]
+[ext_resource type="Texture2D" uid="uid://b6yadhmtwo2rw" path="res://sprites/buyer animations/Couple/couple.png" id="29_tje8a"]
+[ext_resource type="Texture2D" uid="uid://i60yamf03e3d" path="res://sprites/a d.png" id="29_ttp8j"]
+[ext_resource type="Texture2D" uid="uid://uxk5slos7imh" path="res://sprites/space.png" id="29_vfwwa"]
+[ext_resource type="Texture2D" uid="uid://bhpr723iao6n0" path="res://sprites/w s.png" id="30_1a7s0"]
+[ext_resource type="Texture2D" uid="uid://equ546x1rvyj" path="res://sprites/buyer animations/SPH/seller placeholder.png" id="30_cxj1g"]
+[ext_resource type="Texture2D" uid="uid://bf0axb2ch5qg4" path="res://sprites/tab.png" id="31_32quq"]
+[ext_resource type="Texture2D" uid="uid://dh53dckxbycp4" path="res://sprites/buyer animations/SPH/SPH enter_1.png" id="31_q5fv0"]
+[ext_resource type="Texture2D" uid="uid://dc7ah2enx3w7f" path="res://sprites/buyer animations/SPH/SPH enter_2.png" id="32_6a2qh"]
+[ext_resource type="Texture2D" uid="uid://ccsfsa8sh2lov" path="res://sprites/buyer animations/MAW/MAW enter_1.png" id="34_atiao"]
+[ext_resource type="AudioStream" uid="uid://ybg5dtlp1h0n" path="res://sfx/plant_ready.mp3" id="34_jd7ue"]
+[ext_resource type="AudioStream" uid="uid://cxerfbdbs24g6" path="res://sfx/seed_plant.mp3" id="35_i38t8"]
+[ext_resource type="Texture2D" uid="uid://b8jfaygyj3ki5" path="res://sprites/buyer animations/MAW/MAW enter_2.png" id="35_yshmd"]
+[ext_resource type="Texture2D" uid="uid://bjmlacat40u0q" path="res://sprites/buyer animations/MAW/middle aged woman.png" id="36_dege5"]
+[ext_resource type="AudioStream" uid="uid://d4a7oth6pi7cu" path="res://sfx/notify.mp3" id="36_v777g"]
+[ext_resource type="Texture2D" uid="uid://t1knr5ekmjn2" path="res://sprites/buyer animations/OM/OM enter.png" id="37_tis63"]
+[ext_resource type="Texture2D" uid="uid://b0fye2l1wb381" path="res://sprites/buyer animations/Teen/Teen enter_1.png" id="37_u3bpt"]
+[ext_resource type="Texture2D" uid="uid://oedwj0o21e82" path="res://sprites/buyer animations/Teen/Teen enter_2.png" id="38_cy1se"]
+[ext_resource type="Texture2D" uid="uid://dyxccnv6hjqmy" path="res://sprites/buyer animations/OM/OM enter_2.png" id="38_sf35g"]
+[ext_resource type="Texture2D" uid="uid://yvyw2d8mv75o" path="res://sprites/buyer animations/Teen/Teen.png" id="39_3xef7"]
+[ext_resource type="Texture2D" uid="uid://bcqg82vadxegj" path="res://sprites/buyer animations/OM/Old Man.png" id="39_iyru6"]
+[ext_resource type="AudioStream" uid="uid://bmckxuxlrwvh3" path="res://music/Upbeat Gameplay.mp3" id="39_pypvq"]
+[ext_resource type="AudioStream" uid="uid://brgi52kw8lyf" path="res://music/Rising Tension.mp3" id="40_sa4u5"]
+[ext_resource type="Texture2D" uid="uid://bhynl28tpr1am" path="res://sprites/main house stage 2.jpg" id="53_fsn5q"]
+[ext_resource type="Texture2D" uid="uid://17yd0rygwprw" path="res://sprites/main house stage 3.jpg" id="54_hnoaq"]
+[ext_resource type="Texture2D" uid="uid://347r1okvjlpp" path="res://sprites/main house stage 4.jpg" id="55_qgm1r"]
+[ext_resource type="Texture2D" uid="uid://divp3oggslbmo" path="res://sprites/main house stage 5.jpg" id="56_qn7o0"]
+[ext_resource type="AudioStream" uid="uid://c84go5454nauk" path="res://sfx/seed_buy.mp3" id="57_vt2c3"]
+[ext_resource type="AudioStream" uid="uid://b7ql2rlx6ych2" path="res://sfx/plant_sell.mp3" id="58_pmjci"]
+[ext_resource type="Texture2D" uid="uid://drdvpojqmql84" path="res://sprites/loss.png" id="62_0v6cr"]
+[ext_resource type="Texture2D" uid="uid://b7pphbp5ktbmo" path="res://sprites/victory.png" id="63_3qtv6"]
+[ext_resource type="Texture2D" uid="uid://3yerow0e0yut" path="res://sprites/nearloss.png" id="64_x46nh"]
+[ext_resource type="Texture2D" uid="uid://2gimlpad2gtd" path="res://sprites/intro/calendar.png" id="65_e1meb"]
+[ext_resource type="Texture2D" uid="uid://thokjdejg5tk" path="res://sprites/intro/ruined.png" id="66_hfx1o"]
+[ext_resource type="Texture2D" uid="uid://bxsb4k3ydcxoo" path="res://sprites/intro/reinforced.png" id="67_7i31v"]
+[ext_resource type="Texture2D" uid="uid://cwcsvduu8xf0h" path="res://sprites/intro/farm.png" id="68_lenn1"]
+[ext_resource type="Texture2D" uid="uid://dhchf8rwrlpmu" path="res://sprites/intro/shift.png" id="69_01q1l"]
+[ext_resource type="AudioStream" uid="uid://ca0nwxwyopiqg" path="res://music/Somber Piano.wav" id="74_bw73p"]
+[ext_resource type="AudioStream" uid="uid://bncbx8npe27ky" path="res://music/Intro Piano.wav" id="77_cnsa4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6rlpx"]
+size = Vector2(721.632, 1508.79)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_b4h7k"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_f5f2t")
+}],
+"loop": true,
+"name": &"apple",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_udpqh")
+}],
+"loop": true,
+"name": &"black",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_xf7pu")
+}],
+"loop": false,
+"name": &"cherry",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_2pxe7")
+}],
+"loop": false,
+"name": &"default",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_7pboh")
+}],
+"loop": false,
+"name": &"empty",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_ae7gl")
+}],
+"loop": false,
+"name": &"purple",
+"speed": 0.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g1l7i"]
+size = Vector2(943.327, 559.462)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6ni63"]
+size = Vector2(2622.67, 3309.46)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ffmgt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("27_0ybji")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_ndfds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_tje8a")
+}],
+"loop": false,
+"name": &"couple_enter",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29_tje8a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_ndfds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_0ybji")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_7pboh")
+}],
+"loop": false,
+"name": &"couple_exit",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("27_5fduf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_mjqn5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_6unlp")
+}],
+"loop": false,
+"name": &"dd_enter",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29_6unlp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_mjqn5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_5fduf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_7pboh")
+}],
+"loop": false,
+"name": &"dd_exit",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_cxj1g")
+}],
+"loop": false,
+"name": &"default",
+"speed": 0.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("31_q5fv0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_6a2qh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_cxj1g")
+}],
+"loop": false,
+"name": &"enter",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_cxj1g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_6a2qh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_q5fv0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_7pboh")
+}],
+"loop": false,
+"name": &"exit",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("34_atiao")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_yshmd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_dege5")
+}],
+"loop": false,
+"name": &"maw_enter",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("36_dege5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_yshmd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_atiao")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_7pboh")
+}],
+"loop": false,
+"name": &"maw_exit",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("37_tis63")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_sf35g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_iyru6")
+}],
+"loop": false,
+"name": &"om_enter",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("39_iyru6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_sf35g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_tis63")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_7pboh")
+}],
+"loop": false,
+"name": &"om_exit",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("37_u3bpt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_cy1se")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_3xef7")
+}],
+"loop": false,
+"name": &"teen_enter",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("39_3xef7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_cy1se")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_u3bpt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_7pboh")
+}],
+"loop": false,
+"name": &"teen_exit",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u0prk"]
+size = Vector2(111, 80)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7gmws"]
+size = Vector2(112, 80)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ik7go"]
+size = Vector2(110, 79)
+
+[node name="Desk" type="Node2D"]
+script = ExtResource("1_q1cto")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(0, 6500)
+zoom = Vector2(0.75, 0.75)
+
+[node name="TutorialBack" type="Sprite2D" parent="Camera2D"]
+visible = false
+z_index = 8
+position = Vector2(-135, -11)
+scale = Vector2(0.454253, 0.454253)
+texture = ExtResource("2_q6yjk")
+
+[node name="Tutorial" type="Node2D" parent="Camera2D/TutorialBack"]
+position = Vector2(-1403.87, 225.402)
+scale = Vector2(1.91263, 1.91263)
+
+[node name="Sell" type="RichTextLabel" parent="Camera2D/TutorialBack/Tutorial"]
+visible = false
+offset_left = 412.875
+offset_top = -360.707
+offset_right = 1486.87
+offset_bottom = -275.707
+scale = Vector2(0.6, 0.6)
+theme_override_colors/default_color = Color(1, 0.619608, 0.564706, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 75
+text = "click on a customer to sell to them"
+
+[node name="Buy" type="RichTextLabel" parent="Camera2D/TutorialBack/Tutorial"]
+offset_left = 404.818
+offset_top = -441.276
+offset_right = 1424.82
+offset_bottom = -318.276
+scale = Vector2(0.65, 0.65)
+theme_override_colors/default_color = Color(1, 0.619608, 0.564706, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 75
+text = "Click \"buy\" on the pc to buy seeds"
+
+[node name="Perspective" type="RichTextLabel" parent="Camera2D/TutorialBack/Tutorial"]
+offset_left = 443.951
+offset_top = -273.232
+offset_right = 1610.95
+offset_bottom = -155.232
+scale = Vector2(0.5, 0.5)
+theme_override_colors/default_color = Color(0.4, 1, 1, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 100
+text = "					 to look down/up"
+
+[node name="Space" type="Sprite2D" parent="Camera2D/TutorialBack/Tutorial/Perspective"]
+position = Vector2(244, 37)
+scale = Vector2(0.266115, 0.266115)
+texture = ExtResource("29_vfwwa")
+
+[node name="Grow" type="RichTextLabel" parent="Camera2D/TutorialBack/Tutorial"]
+visible = false
+offset_left = 434.743
+offset_top = -186.908
+offset_right = 1296.74
+offset_bottom = -31.9083
+scale = Vector2(0.7, 0.7)
+theme_override_colors/default_color = Color(0.560784, 1, 0.619608, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 65
+text = "click on pot to grow (uses 1 seed)"
+
+[node name="Spin" type="RichTextLabel" parent="Camera2D/TutorialBack/Tutorial"]
+visible = false
+z_index = 5
+offset_left = 410.573
+offset_top = -113.245
+offset_right = 1486.57
+offset_bottom = 170.755
+scale = Vector2(0.6, 0.6)
+theme_override_colors/default_color = Color(0.560784, 1, 0.619608, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 75
+text = "
+				change growth speed and
+				risk mutation"
+
+[node name="AD" type="Sprite2D" parent="Camera2D/TutorialBack/Tutorial/Spin"]
+position = Vector2(178.401, 93.9963)
+scale = Vector2(0.408121, 0.414684)
+texture = ExtResource("29_ttp8j")
+
+[node name="Swap" type="RichTextLabel" parent="Camera2D/TutorialBack/Tutorial"]
+visible = false
+offset_left = 408.271
+offset_top = 15.6655
+offset_right = 1825.27
+offset_bottom = 327.665
+scale = Vector2(0.65, 0.65)
+theme_override_colors/default_color = Color(1, 0.619608, 0.564706, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 65
+text = "
+				swap sold strain 
+		(match grown strain for extra $)"
+
+[node name="WS" type="Sprite2D" parent="Camera2D/TutorialBack/Tutorial/Swap"]
+position = Vector2(169.991, 88.5376)
+scale = Vector2(0.331418, 0.331418)
+texture = ExtResource("30_1a7s0")
+
+[node name="Toggle" type="RichTextLabel" parent="Camera2D/TutorialBack/Tutorial"]
+offset_left = 483.085
+offset_top = -579.395
+offset_right = 1313.08
+offset_bottom = -390.395
+scale = Vector2(0.6, 0.6)
+theme_override_colors/default_color = Color(0.4, 1, 1, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 75
+text = "
+				to toggle tutorial"
+
+[node name="Tab" type="Sprite2D" parent="Camera2D/TutorialBack/Tutorial/Toggle"]
+position = Vector2(161, 103)
+scale = Vector2(0.340909, 0.340909)
+texture = ExtResource("31_32quq")
+
+[node name="Win" type="RichTextLabel" parent="Camera2D/TutorialBack/Tutorial"]
+visible = false
+offset_left = 388.703
+offset_top = 108.896
+offset_right = 1495.7
+offset_bottom = 295.896
+theme_override_colors/default_color = Color(1, 1, 0, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 65
+text = "
+	      to rebuy your house!"
+
+[node name="Enter" type="Sprite2D" parent="Camera2D/TutorialBack/Tutorial/Win"]
+position = Vector2(78.2673, 93.23)
+scale = Vector2(0.162168, 0.162168)
+texture = ExtResource("8_0awdp")
+
+[node name="Notebook" type="Sprite2D" parent="Camera2D/TutorialBack"]
+visible = false
+position = Vector2(1419.91, -22.0141)
+scale = Vector2(0.653525, 0.653525)
+texture = ExtResource("8_nu4ko")
+
+[node name="3Win" type="Sprite2D" parent="Camera2D/TutorialBack/Notebook"]
+visible = false
+position = Vector2(-67.365, -727.601)
+scale = Vector2(0.793191, 0.793191)
+texture = ExtResource("9_rfg2f")
+
+[node name="4Fail" type="Sprite2D" parent="Camera2D/TutorialBack/Notebook"]
+visible = false
+position = Vector2(-13.4686, -357.064)
+scale = Vector2(0.816721, 0.816721)
+texture = ExtResource("10_donw6")
+
+[node name="DiffOk" type="Sprite2D" parent="Camera2D/TutorialBack/Notebook"]
+visible = false
+position = Vector2(30.3222, 602.967)
+scale = Vector2(0.962927, 0.962927)
+texture = ExtResource("12_pyakf")
+
+[node name="DiffBad" type="Sprite2D" parent="Camera2D/TutorialBack/Notebook"]
+visible = false
+position = Vector2(37.0593, 107.793)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("12_xxghp")
+
+[node name="UpdateBack" type="Sprite2D" parent="Camera2D"]
+visible = false
+z_index = 8
+position = Vector2(2, 383)
+scale = Vector2(0.616763, 0.112076)
+texture = ExtResource("2_q6yjk")
+
+[node name="New Mutate" type="RichTextLabel" parent="Camera2D/UpdateBack"]
+z_index = 5
+offset_left = -599.907
+offset_top = -847.64
+offset_right = 18.0934
+offset_bottom = -761.64
+scale = Vector2(2, 10)
+theme_override_colors/default_color = Color(1, 1, 0, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 85
+text = "tutorial updated!"
+
+[node name="Toggle" type="RichTextLabel" parent="Camera2D/UpdateBack"]
+offset_left = -359.944
+offset_top = -160.605
+offset_right = 470.056
+offset_bottom = 28.3948
+scale = Vector2(1, 5)
+theme_override_colors/default_color = Color(0.4, 1, 1, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 75
+text = "
+				to toggle tutorial"
+
+[node name="Tab" type="Sprite2D" parent="Camera2D/UpdateBack/Toggle"]
+position = Vector2(161, 103)
+scale = Vector2(0.340909, 0.340909)
+texture = ExtResource("31_32quq")
+
+[node name="UpdateNote" type="Sprite2D" parent="Camera2D"]
+visible = false
+z_index = 8
+position = Vector2(19.3124, 377.625)
+scale = Vector2(0.586676, 0.106395)
+texture = ExtResource("8_nu4ko")
+
+[node name="New Mutate" type="RichTextLabel" parent="Camera2D/UpdateNote"]
+z_index = 5
+offset_left = -779.498
+offset_top = -861.179
+offset_right = -10.4978
+offset_bottom = -775.179
+scale = Vector2(2, 10)
+theme_override_colors/default_color = Color(0.219501, 0.219501, 0.219501, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 85
+text = "combo notes updated"
+
+[node name="Toggle" type="RichTextLabel" parent="Camera2D/UpdateNote"]
+offset_left = -435.185
+offset_top = -146.859
+offset_right = 394.815
+offset_bottom = 42.1411
+scale = Vector2(1, 5)
+theme_override_colors/default_color = Color(0.151276, 0.151276, 0.151276, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 75
+text = "
+				to toggle tutorial"
+
+[node name="Tab" type="Sprite2D" parent="Camera2D/UpdateNote/Toggle"]
+position = Vector2(161, 103)
+scale = Vector2(0.340909, 0.340909)
+texture = ExtResource("31_32quq")
+
+[node name="tut_toggle" type="AudioStreamPlayer2D" parent="Camera2D"]
+stream = ExtResource("14_rn4ev")
+volume_db = 5.5
+max_distance = 500.0
+attenuation = 1e-05
+panning_strength = 0.0
+
+[node name="look" type="AudioStreamPlayer2D" parent="Camera2D"]
+stream = ExtResource("14_qd6ed")
+volume_db = -6.0
+max_distance = 500.0
+attenuation = 1e-05
+panning_strength = 0.0
+
+[node name="Garden" type="Node2D" parent="."]
+z_index = 2
+position = Vector2(0, 540)
+
+[node name="Dial" parent="Garden" instance=ExtResource("2_xh76d")]
+position = Vector2(-768, 348)
+scale = Vector2(0.375, 0.375)
+
+[node name="ClayPot" type="Sprite2D" parent="Garden"]
+position = Vector2(0, 255)
+scale = Vector2(0.556147, 0.556147)
+texture = ExtResource("3_ac7d1")
+
+[node name="pot_1_area" type="Area2D" parent="Garden/ClayPot"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Garden/ClayPot/pot_1_area"]
+position = Vector2(6.10352e-05, -376.6)
+shape = SubResource("RectangleShape2D_6rlpx")
+
+[node name="Growing" type="Sprite2D" parent="Garden/ClayPot"]
+visible = false
+position = Vector2(-4.24481, -469.061)
+scale = Vector2(2.12245, 2.12245)
+texture = ExtResource("4_s8hfo")
+
+[node name="TomatoCherry" type="Sprite2D" parent="Garden/ClayPot"]
+visible = false
+position = Vector2(-12.735, -728)
+scale = Vector2(1.367, 1.367)
+texture = ExtResource("5_elg6r")
+
+[node name="TomatoApple" type="Sprite2D" parent="Garden/ClayPot"]
+visible = false
+position = Vector2(-12.7351, -728)
+scale = Vector2(1.367, 1.367)
+texture = ExtResource("8_lugi2")
+
+[node name="TomatoPurple" type="Sprite2D" parent="Garden/ClayPot"]
+visible = false
+position = Vector2(-12.7351, -728)
+scale = Vector2(1.367, 1.367)
+texture = ExtResource("7_fmrjj")
+
+[node name="TomatoBlack" type="Sprite2D" parent="Garden/ClayPot"]
+visible = false
+position = Vector2(-12.7351, -728)
+scale = Vector2(1.367, 1.367)
+texture = ExtResource("6_obqx6")
+
+[node name="TomatoBase" type="Sprite2D" parent="Garden/ClayPot"]
+visible = false
+position = Vector2(-12.7349, -728)
+scale = Vector2(1.36735, 1.36735)
+texture = ExtResource("5_gqoce")
+
+[node name="Strain Display" type="AnimatedSprite2D" parent="Garden/ClayPot"]
+position = Vector2(0, 80.6531)
+scale = Vector2(2.66362, 2.66362)
+sprite_frames = SubResource("SpriteFrames_b4h7k")
+
+[node name="Bunkhouse-interior-4r-ranch-6c6Ac1-1025" type="Sprite2D" parent="Garden"]
+z_index = -5
+position = Vector2(121, 27)
+scale = Vector2(4.61134, 4.61134)
+texture = ExtResource("20_vl6aj")
+region_enabled = true
+region_rect = Rect2(0, 777.716, 702, 246.284)
+
+[node name="Seeds" type="Sprite2D" parent="Garden"]
+position = Vector2(787, 326)
+scale = Vector2(0.192857, 0.192857)
+texture = ExtResource("17_5n4yn")
+
+[node name="MainHouseStage2" type="Sprite2D" parent="Garden"]
+z_index = -6
+position = Vector2(121, 27)
+scale = Vector2(4.611, 4.611)
+texture = ExtResource("53_fsn5q")
+region_enabled = true
+region_rect = Rect2(0, 777.716, 702, 246.284)
+
+[node name="MainHouseStage3" type="Sprite2D" parent="Garden"]
+z_index = -7
+position = Vector2(121, 27)
+scale = Vector2(4.611, 4.611)
+texture = ExtResource("54_hnoaq")
+region_enabled = true
+region_rect = Rect2(0, 777.716, 702, 246.284)
+
+[node name="MainHouseStage4" type="Sprite2D" parent="Garden"]
+z_index = -8
+position = Vector2(121, 27)
+scale = Vector2(4.611, 4.611)
+texture = ExtResource("55_qgm1r")
+region_enabled = true
+region_rect = Rect2(0, 777.716, 702, 246.284)
+
+[node name="MainHouseStage5" type="Sprite2D" parent="Garden"]
+z_index = -9
+position = Vector2(121, 27)
+scale = Vector2(4.611, 4.611)
+texture = ExtResource("56_qn7o0")
+region_enabled = true
+region_rect = Rect2(0, 777.716, 702, 246.284)
+
+[node name="ready" type="AudioStreamPlayer2D" parent="Garden"]
+stream = ExtResource("34_jd7ue")
+volume_db = 2.5
+max_distance = 1500.0
+attenuation = 1e-05
+panning_strength = 0.0
+
+[node name="plant" type="AudioStreamPlayer2D" parent="Garden"]
+stream = ExtResource("35_i38t8")
+volume_db = 18.0
+
+[node name="tutorial" type="AudioStreamPlayer2D" parent="Garden"]
+stream = ExtResource("36_v777g")
+volume_db = 5.0
+max_distance = 3000.0
+attenuation = 1.10957e-05
+
+[node name="happy" type="AudioStreamPlayer2D" parent="Garden"]
+position = Vector2(0, 623)
+stream = ExtResource("39_pypvq")
+autoplay = true
+attenuation = 1.27456e-05
+panning_strength = 0.0
+
+[node name="tense" type="AudioStreamPlayer2D" parent="Garden"]
+position = Vector2(0, 623)
+stream = ExtResource("40_sa4u5")
+attenuation = 1.27456e-05
+panning_strength = 0.0
+
+[node name="Service" type="Node2D" parent="."]
+z_index = -5
+position = Vector2(0, -540)
+
+[node name="Desk" type="Sprite2D" parent="Service"]
+z_index = 2
+position = Vector2(0, 865)
+scale = Vector2(1.93011, 1.93011)
+texture = ExtResource("10_g7pce")
+
+[node name="BuyTomato" type="Sprite2D" parent="Service"]
+z_index = 2
+position = Vector2(-534, 151)
+scale = Vector2(0.489756, 0.489756)
+texture = ExtResource("11_26t7q")
+
+[node name="buy tomato" type="Area2D" parent="Service/BuyTomato"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Service/BuyTomato/buy tomato"]
+position = Vector2(42.8781, -110.259)
+shape = SubResource("RectangleShape2D_g1l7i")
+
+[node name="LastSold" type="Sprite2D" parent="Service/BuyTomato"]
+position = Vector2(-242.978, 392.032)
+scale = Vector2(0.67728, 0.67728)
+texture = ExtResource("18_okuis")
+
+[node name="TLast" type="AnimatedSprite2D" parent="Service/BuyTomato/LastSold"]
+position = Vector2(-584.863, 51.2509)
+scale = Vector2(3.33486, 3.33486)
+skew = 0.0628319
+sprite_frames = SubResource("SpriteFrames_b4h7k")
+animation = &"empty"
+
+[node name="T2nd" type="AnimatedSprite2D" parent="Service/BuyTomato/LastSold"]
+position = Vector2(3.01477, 12.059)
+scale = Vector2(3.335, 3.335)
+sprite_frames = SubResource("SpriteFrames_b4h7k")
+animation = &"empty"
+
+[node name="T3rd" type="AnimatedSprite2D" parent="Service/BuyTomato/LastSold"]
+position = Vector2(497.435, 39.1918)
+scale = Vector2(3.25285, 3.25285)
+skew = -0.0628319
+sprite_frames = SubResource("SpriteFrames_b4h7k")
+animation = &"empty"
+
+[node name="sell tomato" type="Area2D" parent="Service"]
+position = Vector2(382, -63)
+scale = Vector2(0.248983, 0.248983)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Service/sell tomato"]
+position = Vector2(10.0408, 16.064)
+shape = SubResource("RectangleShape2D_6ni63")
+
+[node name="Buyer" type="AnimatedSprite2D" parent="Service"]
+position = Vector2(387, -40)
+scale = Vector2(0.235592, 0.235592)
+sprite_frames = SubResource("SpriteFrames_ffmgt")
+animation = &"enter"
+frame = 2
+frame_progress = 1.0
+
+[node name="TomatoBackground" type="Sprite2D" parent="Service"]
+z_index = 2
+position = Vector2(816.344, 276.311)
+scale = Vector2(2.09835, 2.09835)
+texture = ExtResource("13_e1xhw")
+
+[node name="Tomato display" type="AnimatedSprite2D" parent="Service"]
+z_index = 2
+position = Vector2(817, 266)
+scale = Vector2(1.90417, 1.90417)
+sprite_frames = SubResource("SpriteFrames_b4h7k")
+
+[node name="Bunkhouse-interior-4r-ranch-6c6Ac1-1024" type="Sprite2D" parent="Service"]
+z_index = -5
+position = Vector2(-169, -326)
+scale = Vector2(3.47885, 3.47885)
+texture = ExtResource("20_vl6aj")
+
+[node name="Buyalogue" type="RichTextLabel" parent="Service"]
+offset_left = -909.0
+offset_top = -394.0
+offset_right = -8.0
+offset_bottom = -92.0
+theme_override_colors/default_color = Color(1, 1, 0, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 65
+text = "“You’re looking awfully well considering… everything. Hope your plants are doing the same.”"
+
+[node name="MainHouseStage2" type="Sprite2D" parent="Service"]
+z_index = -6
+position = Vector2(-169, -326)
+scale = Vector2(3.479, 3.479)
+texture = ExtResource("53_fsn5q")
+
+[node name="MainHouseStage3" type="Sprite2D" parent="Service"]
+z_index = -7
+position = Vector2(-169, -326)
+scale = Vector2(3.479, 3.479)
+texture = ExtResource("54_hnoaq")
+
+[node name="MainHouseStage4" type="Sprite2D" parent="Service"]
+z_index = -8
+position = Vector2(-169, -326)
+scale = Vector2(3.479, 3.479)
+texture = ExtResource("55_qgm1r")
+
+[node name="MainHouseStage5" type="Sprite2D" parent="Service"]
+z_index = -9
+position = Vector2(-169, -326)
+scale = Vector2(3.479, 3.479)
+texture = ExtResource("56_qn7o0")
+
+[node name="buy" type="AudioStreamPlayer2D" parent="Service"]
+stream = ExtResource("57_vt2c3")
+volume_db = -7.0
+max_distance = 500.0
+attenuation = 1e-05
+
+[node name="sell" type="AudioStreamPlayer2D" parent="Service"]
+stream = ExtResource("58_pmjci")
+volume_db = -4.0
+max_distance = 500.0
+attenuation = 1.03526e-05
+panning_strength = 0.0
+
+[node name="Minigame" type="Node2D" parent="."]
+z_index = -12
+position = Vector2(0, 2500)
+
+[node name="Target 1" type="AnimatedSprite2D" parent="Minigame"]
+position = Vector2(-940, 310)
+scale = Vector2(1.3, 1.3)
+sprite_frames = SubResource("SpriteFrames_b4h7k")
+animation = &"purple"
+
+[node name="Target 1" type="Area2D" parent="Minigame/Target 1"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Minigame/Target 1/Target 1"]
+position = Vector2(-5.5, 8)
+shape = SubResource("RectangleShape2D_u0prk")
+disabled = true
+
+[node name="Target 2" type="AnimatedSprite2D" parent="Minigame"]
+position = Vector2(-940, -390)
+scale = Vector2(1.3, 1.3)
+sprite_frames = SubResource("SpriteFrames_b4h7k")
+animation = &"purple"
+
+[node name="Target 2" type="Area2D" parent="Minigame/Target 2"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Minigame/Target 2/Target 2"]
+position = Vector2(-7, 8)
+shape = SubResource("RectangleShape2D_7gmws")
+disabled = true
+
+[node name="Target 3" type="AnimatedSprite2D" parent="Minigame"]
+position = Vector2(-940, -40)
+scale = Vector2(1.3, 1.3)
+sprite_frames = SubResource("SpriteFrames_b4h7k")
+animation = &"purple"
+
+[node name="Target 3" type="Area2D" parent="Minigame/Target 3"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Minigame/Target 3/Target 3"]
+position = Vector2(-6, 10.5)
+shape = SubResource("RectangleShape2D_ik7go")
+disabled = true
+
+[node name="Shears" parent="Minigame" instance=ExtResource("13_w5k64")]
+position = Vector2(12, 426)
+scale = Vector2(0.5, 0.5)
+
+[node name="ShearPos" type="Node2D" parent="Minigame"]
+position = Vector2(12, 426)
+
+[node name="Tomatoplant" type="Sprite2D" parent="Minigame"]
+z_index = -6
+position = Vector2(-103, -449)
+scale = Vector2(4.397, 4.397)
+texture = ExtResource("21_s0lki")
+
+[node name="Deltamoney" type="Node2D" parent="."]
+scale = Vector2(0.6, 0.6)
+
+[node name="Deltamoney" type="RichTextLabel" parent="Deltamoney"]
+z_index = 10
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -283.0
+offset_right = 140.0
+offset_bottom = 398.0
+grow_horizontal = 2
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 100
+bbcode_enabled = true
+text_direction = 1
+
+[node name="Labels" type="Node2D" parent="."]
+
+[node name="Money" type="RichTextLabel" parent="Labels"]
+offset_left = -930.0
+offset_top = -1058.0
+offset_right = -312.0
+offset_bottom = -905.0
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 150
+text = "$15"
+
+[node name="Tomato#" type="RichTextLabel" parent="Labels"]
+z_index = 5
+offset_left = -304.0
+offset_top = -94.0
+offset_right = 952.0
+offset_bottom = 285.0
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 100
+text_direction = 2
+
+[node name="Seed#" type="RichTextLabel" parent="Labels"]
+z_index = 4
+offset_left = 658.0
+offset_top = 979.0
+offset_right = 917.0
+offset_bottom = 1263.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 100
+text_direction = 2
+
+[node name="New Mutate" type="RichTextLabel" parent="Labels"]
+visible = false
+z_index = 5
+offset_left = -494.0
+offset_top = 54.0
+offset_right = 522.0
+offset_bottom = 166.0
+theme_override_colors/default_color = Color(1, 1, 0, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 85
+text = "mutation discovered: yellow"
+
+[node name="Mutateswap" type="Node2D" parent="Labels"]
+visible = false
+z_index = 3
+
+[node name="Question" type="RichTextLabel" parent="Labels/Mutateswap"]
+offset_left = -555.0
+offset_top = 71.0
+offset_right = 558.0
+offset_bottom = 162.0
+theme_override_colors/default_color = Color(1, 1, 0, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 85
+text = "Mutated. Switch current strain?"
+
+[node name="Yes" type="RichTextLabel" parent="Labels/Mutateswap"]
+offset_left = -557.0
+offset_top = 779.0
+offset_right = -95.0
+offset_bottom = 1116.0
+theme_override_colors/default_color = Color(0, 1, 0, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 110
+text = "
+Yes -"
+
+[node name="Z" type="Sprite2D" parent="Labels/Mutateswap/Yes"]
+position = Vector2(298, 163)
+scale = Vector2(0.281633, 0.281633)
+texture = ExtResource("27_telyl")
+
+[node name="no" type="RichTextLabel" parent="Labels/Mutateswap"]
+offset_left = 186.0
+offset_top = 772.0
+offset_right = 580.0
+offset_bottom = 1126.0
+theme_override_colors/default_color = Color(1, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 110
+text = "
+       - no"
+
+[node name="X" type="Sprite2D" parent="Labels/Mutateswap/no"]
+position = Vector2(107, 166)
+scale = Vector2(0.286634, 0.286634)
+texture = ExtResource("28_sdsab")
+
+[node name="Minigame UI" type="RichTextLabel" parent="Labels"]
+offset_left = -348.0
+offset_top = 1927.0
+offset_right = 587.0
+offset_bottom = 2176.0
+theme_override_colors/default_color = Color(0.764706, 1, 1, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 85
+text = "
+Press        to harvest"
+scroll_active = false
+
+[node name="C" type="Sprite2D" parent="Labels/Minigame UI"]
+position = Vector2(267, 120)
+scale = Vector2(0.299397, 0.299397)
+texture = ExtResource("26_b8ome")
+
+[node name="Loss" type="Sprite2D" parent="."]
+position = Vector2(-64, 4500)
+scale = Vector2(2.13676, 2.13676)
+texture = ExtResource("62_0v6cr")
+
+[node name="Loss" type="RichTextLabel" parent="Loss"]
+visible = false
+offset_left = -371.123
+offset_top = -203.111
+offset_right = 573.877
+offset_bottom = 289.889
+scale = Vector2(0.85, 0.85)
+theme_override_colors/default_color = Color(0.060669, 0.624651, 1, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 100
+text = " You weren't prepared 
+			for winter.
+
+
+		   Game over."
+
+[node name="Victory" type="Sprite2D" parent="."]
+position = Vector2(-69.565, -4500)
+scale = Vector2(0.565374, 0.472415)
+texture = ExtResource("63_3qtv6")
+
+[node name="Loss" type="Sprite2D" parent="Victory"]
+z_index = -1
+position = Vector2(-52.0629, 57.1533)
+scale = Vector2(3.57137, 4.27413)
+texture = ExtResource("62_0v6cr")
+
+[node name="Win" type="RichTextLabel" parent="Victory"]
+visible = false
+offset_left = -1113.0
+offset_top = -885.0
+offset_right = -296.0
+offset_bottom = -305.0
+scale = Vector2(3.25, 3.25)
+theme_override_colors/default_color = Color(0.571325, 0.580031, 0.0733372, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 100
+text = "	Rebought your      
+	house in time.
+
+
+
+		victory."
+
+[node name="Nearloss" type="Sprite2D" parent="Victory"]
+z_index = -1
+position = Vector2(278.692, 48.6859)
+scale = Vector2(-5.055, 6.05)
+texture = ExtResource("64_x46nh")
+
+[node name="Intro" type="Node2D" parent="."]
+
+[node name="Calendar" type="Sprite2D" parent="Intro"]
+position = Vector2(-3, 6547)
+scale = Vector2(2.22135, 2.22135)
+texture = ExtResource("65_e1meb")
+
+[node name="Farm" type="RichTextLabel" parent="Intro/Calendar"]
+offset_left = -326.828
+offset_top = -190.424
+offset_right = 329.172
+offset_bottom = -57.4243
+theme_override_colors/default_color = Color(3.36915e-06, 0, 0.822498, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 45
+text = "Now, you must earn $500 to rebuild your house before winter arrives."
+
+[node name="Ruined" type="Sprite2D" parent="Intro"]
+position = Vector2(0, 6500)
+scale = Vector2(3.55, 3.55)
+texture = ExtResource("66_hfx1o")
+
+[node name="Farm" type="RichTextLabel" parent="Intro/Ruined"]
+offset_left = -195.775
+offset_top = -125.916
+offset_right = 203.225
+offset_bottom = 7.08445
+theme_override_colors/default_color = Color(0.980059, 0.941454, 0, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 30
+text = "however, farm and house alike were destroyed in the blast."
+
+[node name="Reinforced" type="Sprite2D" parent="Intro"]
+position = Vector2(0, 6500)
+scale = Vector2(2.21745, 2.21745)
+texture = ExtResource("67_7i31v")
+
+[node name="Farm" type="RichTextLabel" parent="Intro/Reinforced"]
+offset_left = -297.639
+offset_top = -155.584
+offset_right = 309.361
+offset_bottom = -22.5842
+theme_override_colors/default_color = Color(0.610251, 0.988823, 1, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 40
+text = "you reinforced your house when you heard about \"nuclear winter\"."
+
+[node name="Farm2" type="RichTextLabel" parent="Intro/Reinforced"]
+offset_left = -337.776
+offset_top = -39.2342
+offset_right = 371.224
+offset_bottom = 93.7658
+theme_override_colors/default_color = Color(0.610251, 0.988823, 1, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 40
+text = "you would be ready when the bomb came."
+
+[node name="Farm" type="Sprite2D" parent="Intro"]
+position = Vector2(0, 6500)
+scale = Vector2(2.07861, 2.07861)
+texture = ExtResource("68_lenn1")
+
+[node name="Farm" type="RichTextLabel" parent="Intro/Farm"]
+offset_left = -229.481
+offset_top = -201.577
+offset_right = 236.519
+offset_bottom = 1093.42
+theme_override_colors/default_color = Color(0.254955, 4.39193e-05, 0.254953, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 55
+text = "before the war, you were a farmer."
+
+[node name="Shift" type="Sprite2D" parent="Intro"]
+position = Vector2(-745, 6884)
+scale = Vector2(0.369291, 0.369291)
+texture = ExtResource("69_01q1l")
+
+[node name="Shift2" type="RichTextLabel" parent="Intro/Shift"]
+offset_left = 493.104
+offset_top = -120.857
+offset_right = 2245.1
+offset_bottom = 1174.14
+theme_override_colors/default_color = Color(1, 0.752085, 0.985535, 1)
+theme_override_fonts/normal_font = ExtResource("22_5seep")
+theme_override_font_sizes/normal_font_size = 250
+text = "for next screen"
+
+[node name="Piano" type="AudioStreamPlayer2D" parent="Intro"]
+position = Vector2(0, 6500)
+stream = ExtResource("77_cnsa4")
+autoplay = true
+max_distance = 300.0
+attenuation = 1e-05
+panning_strength = 0.0
+
+[node name="End" type="AudioStreamPlayer2D" parent="."]
+scale = Vector2(0.565374, 0.472415)
+stream = ExtResource("74_bw73p")
+max_distance = 10000.0
+attenuation = 1.36604e-05
+panning_strength = 0.0
+
+[connection signal="mouse_entered" from="Garden/ClayPot/pot_1_area" to="." method="_on_pot_1_area_mouse_entered"]
+[connection signal="mouse_exited" from="Garden/ClayPot/pot_1_area" to="." method="_on_pot_1_area_mouse_exited"]
+[connection signal="mouse_entered" from="Service/BuyTomato/buy tomato" to="." method="_on_buy_tomato_mouse_entered"]
+[connection signal="mouse_exited" from="Service/BuyTomato/buy tomato" to="." method="_on_buy_tomato_mouse_exited"]
+[connection signal="mouse_entered" from="Service/sell tomato" to="." method="_on_sell_tomato_mouse_entered"]
+[connection signal="mouse_exited" from="Service/sell tomato" to="." method="_on_sell_tomato_mouse_exited"]
+[connection signal="area_entered" from="Minigame/Target 1/Target 1" to="." method="_on_target_1_area_entered"]
+[connection signal="area_entered" from="Minigame/Target 2/Target 2" to="." method="_on_target_2_area_entered"]
+[connection signal="area_entered" from="Minigame/Target 3/Target 3" to="." method="_on_target_3_area_entered"]
